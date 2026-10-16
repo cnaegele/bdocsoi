@@ -102,7 +102,7 @@ switch (contexte) {
     break;
   case 'afft218accusereceptiondossier':
     siddoccontexte = 'OPCAccuseReceptionDossier'
-    sformatdoccontexte = '7'
+    sformatdoccontexte = '0' //0 pour envoi mail par BDOCI
     pagecontexte = '/goeland/bdocsoi/axios/afft218accusereceptiondossier.php'
     break;
   case 'afft218accusereceptionoppint':
