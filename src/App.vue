@@ -137,6 +137,11 @@ switch (contexte) {
     sformatdoccontexte = '7'
     pagecontexte = '/goeland/bdocsoi/axios/afft218permisconstruire.php'
     break;
+  case 'afft218permisconstruirecompl':
+    siddoccontexte = 'PermisDeConstruireComplementaire'
+    sformatdoccontexte = '7'
+    pagecontexte = '/goeland/bdocsoi/axios/afft218permisconstruire.php'
+    break;
   case 'afft327lettredispenseautorisation':
     siddoccontexte = 'OPCDispenseAutorisation'
     sformatdoccontexte = '7'
