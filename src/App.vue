@@ -117,7 +117,16 @@ switch (contexte) {
   case 'afft218reponseobservation':
     siddoccontexte = 'OPCReponseObservation'
     sformatdoccontexte = '7'
-    pagecontexte = '/goeland/bdocsoi/axios/afft218accusereceptionoppint.php'
+    pagecontexte = '/goeland/bdocsoi/axios/afft218reponseobservation.php'
+    if (prmsidocument !== null && prmsidocument !== '') {
+      iddocument = stringToPositiveInteger(prmsidocument)
+    }
+    params = new URLSearchParams([['idaffaire', (idaffaire ?? 0).toString()], ['iddocument', (iddocument ?? 0).toString()]])
+    break; 
+  case 'afft218reponseopposition':
+    siddoccontexte = 'OPCReponseOpposition'
+    sformatdoccontexte = '7'
+    pagecontexte = '/goeland/bdocsoi/axios/afft218reponseopposition.php'
     if (prmsidocument !== null && prmsidocument !== '') {
       iddocument = stringToPositiveInteger(prmsidocument)
     }
